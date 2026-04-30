@@ -2,7 +2,7 @@
 
 A deep learning project that recognizes American Sign Language (ASL) fingerspelling letters (A-Z) using transfer learning with MobileNetV2 and a custom attention mechanism.
 
-## 🎯 Project Overview
+## Project Overview
 
 This project demonstrates building a computer vision model to classify ASL fingerspelling letters from images. It showcases practical skills in:
 
@@ -12,7 +12,7 @@ This project demonstrates building a computer vision model to classify ASL finge
 - **Data Augmentation** techniques
 - **Model Fine-tuning** strategies
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Category | Technology |
 |----------|------------|
@@ -22,7 +22,7 @@ This project demonstrates building a computer vision model to classify ASL finge
 | Data Processing | NumPy, OpenCV (optional) |
 | Visualization | Matplotlib |
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 isl_letter_translation-main/
@@ -35,7 +35,7 @@ isl_letter_translation-main/
     └── test/                 # Validation images (A-Z folders)
 ```
 
-## 📊 What I Learned
+## What I Learnt
 
 ### 1. Transfer Learning
 - Used MobileNetV2 pre-trained on ImageNet as a feature extractor
@@ -60,7 +60,7 @@ isl_letter_translation-main/
 - Regularization (L2) and Dropout for preventing overfitting
 - Model serialization and loading
 
-## 🚀 How to Run
+## How to Run
 
 ### Prerequisites
 ```bash
@@ -93,7 +93,7 @@ letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 print(f"Predicted letter: {letters[class_idx]}")
 ```
 
-## 📈 Model Architecture
+## Model Architecture
 
 ```
 MobileNetV2 (Pre-trained, frozen)
